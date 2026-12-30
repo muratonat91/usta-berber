@@ -1,0 +1,12 @@
+/* Taze ve yakin: saglik, beslenme, cocuk, hayvan, temizlik, spor */
+@import "@fontsource-variable/gabarito";
+@import "@fontsource-variable/nunito-sans";
+
+:root {
+  color-scheme: light;
+  --zemin: #f0f7f1; --yuzey: #ffffff; --yuzey-2: #deecdf; --cizgi: #c9dccb; --yazi: #10231a; --yazi-2: #4a6155;
+  --vurgu: #0f6b45; --vurgu-yazi: #ffffff; --vurgu-acik: #d2f0dd; --tehlike: #b3261e; --basari: #0b6b46; --uyari: #855300;
+  --serit: #0d4632; --serit-yazi: #e8fbef; --ek: #ffb48f; --ek-yazi: #3a1503;
+  --govde: "Nunito Sans Variable", system-ui, sans-serif; --baslik: "Gabarito Variable", system-ui, sans-serif; --baslik-aralik: -.015em; --baslik-kalin: 700;
+  --kose: 1rem; --golge: 0 1px 2px rgb(10 16 28 / .06); --golge-ust: 0 22px 56px -16px rgb(10 16 28 / .32);
+}

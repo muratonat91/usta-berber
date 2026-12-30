@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+  <!-- Usta Berber Marka Simgesi -->
+  <rect width="48" height="48" rx="10" fill="#16462c"/>
+  <!-- Pirinç/Altın rengi ustura ve makas sembolü -->
+  <path d="M14 36 C14 36, 17 31, 20 28 L30 18 C32 16, 35 16, 36 17 C37 18, 37 21, 35 23 L25 33 C22 36, 17 39, 14 36 Z" stroke="#c49a45" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="16" cy="34" r="2" fill="#c49a45"/>
+  <path d="M22 26 L12 16 C10.5 14.5, 10.5 12, 12 10.5 C13.5 9, 16 9, 17.5 10.5 L27 20" stroke="#c49a45" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="13" cy="12" r="3" stroke="#c49a45" stroke-width="2"/>
+  <circle cx="34" cy="33" r="3" stroke="#c49a45" stroke-width="2"/>
+  <path d="M26 27 L33 34" stroke="#c49a45" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="22" y1="15" x2="33" y2="26" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
+</svg>

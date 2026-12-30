@@ -1,0 +1,11 @@
+/* Sakin ve net: randevu, takip, muhasebe, egitim */
+@import "@fontsource-variable/schibsted-grotesk";
+
+:root {
+  color-scheme: light;
+  --zemin: #f2f5f9; --yuzey: #ffffff; --yuzey-2: #e6ebf2; --cizgi: #d2dae5; --yazi: #111a2c; --yazi-2: #4f5c73;
+  --vurgu: #2340c7; --vurgu-yazi: #ffffff; --vurgu-acik: #dfe5ff; --tehlike: #b3261e; --basari: #0b6b46; --uyari: #855300;
+  --serit: #14206b; --serit-yazi: #eef1ff; --ek: #ffce3a; --ek-yazi: #2b2000;
+  --govde: "Schibsted Grotesk Variable", system-ui, sans-serif; --baslik: "Schibsted Grotesk Variable", system-ui, sans-serif; --baslik-aralik: -.022em; --baslik-kalin: 800;
+  --kose: .6rem; --golge: 0 1px 2px rgb(10 16 28 / .06); --golge-ust: 0 22px 56px -16px rgb(10 16 28 / .32);
+}

@@ -1,0 +1,12 @@
+/* Koyu ve odakli: muzik, oyun, yazilim, gece hayati */
+@import "@fontsource-variable/red-hat-display";
+@import "@fontsource-variable/red-hat-text";
+
+:root {
+  color-scheme: dark;
+  --zemin: #12151c; --yuzey: #1b202a; --yuzey-2: #272e3b; --cizgi: #363f4f; --yazi: #eef1f7; --yazi-2: #a7b1c4;
+  --vurgu: #ffb454; --vurgu-yazi: #2a1700; --vurgu-acik: #43331d; --tehlike: #ff8d80; --basari: #5fd3a2; --uyari: #f0bd62;
+  --serit: #232b52; --serit-yazi: #e9edff; --ek: #8fb4ff; --ek-yazi: #0c1a3a;
+  --govde: "Red Hat Text Variable", system-ui, sans-serif; --baslik: "Red Hat Display Variable", system-ui, sans-serif; --baslik-aralik: -.022em; --baslik-kalin: 800;
+  --kose: .7rem; --golge: 0 1px 2px rgb(10 16 28 / .3); --golge-ust: 0 22px 56px -16px rgb(10 16 28 / .7);
+}

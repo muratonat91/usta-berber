@@ -1,0 +1,60 @@
+/* Ortak temel; degistirmeyin. Renk, yazi tipi ve kose ayarlari index.css'te secilen temalar/*.css dosyasindadir. */
+@theme inline {
+  --color-zemin: var(--zemin); --color-yuzey: var(--yuzey); --color-yuzey-2: var(--yuzey-2); --color-cizgi: var(--cizgi);
+  --color-yazi: var(--yazi); --color-yazi-2: var(--yazi-2); --color-vurgu: var(--vurgu); --color-vurgu-yazi: var(--vurgu-yazi);
+  --color-vurgu-acik: var(--vurgu-acik); --color-tehlike: var(--tehlike); --color-basari: var(--basari); --color-uyari: var(--uyari);
+  --color-serit: var(--serit); --color-serit-yazi: var(--serit-yazi); --color-ek: var(--ek); --color-ek-yazi: var(--ek-yazi);
+  --font-sans: var(--govde); --font-baslik: var(--baslik);
+  --radius-ufak: var(--kose); --radius-genis: calc(var(--kose) * 1.6);
+  --shadow-kart: var(--golge); --shadow-ust: var(--golge-ust);
+  --ease-cik: cubic-bezier(.23, 1, .32, 1); --ease-cekmece: cubic-bezier(.32, .72, 0, 1);
+}
+@layer base {
+  * { border-color: var(--cizgi); }
+  html { background: var(--zemin); color: var(--yazi); font-family: var(--govde); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; scroll-behavior: smooth; }
+  body { min-height: 100dvh; font-size: 1rem; line-height: 1.55; }
+  h1, h2, h3 { font-family: var(--baslik); font-weight: var(--baslik-kalin, 700); text-wrap: balance; line-height: 1.1; letter-spacing: var(--baslik-aralik, -.02em); word-spacing: .06em; }
+  p { text-wrap: pretty; }
+  button, [role=button], label:has(input), summary { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  :focus-visible { outline: 2px solid var(--vurgu); outline-offset: 2px; }
+  ::selection { background: var(--vurgu); color: var(--vurgu-yazi); }
+  input, textarea, select { font: inherit; color: inherit; }
+  ::placeholder { color: var(--yazi-2); opacity: .8; }
+  img { max-width: 100%; } .grid > * { min-width: 0; }
+  * { scrollbar-width: thin; scrollbar-color: var(--cizgi) transparent; }
+}
+@layer components {
+  .dugme { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 2.75rem; padding: 0 1.1rem; border-radius: var(--kose); font-weight: 600; white-space: nowrap; transition: transform 140ms var(--ease-cik), background-color 140ms, border-color 140ms, opacity 140ms; user-select: none; }
+  .dugme:active:not(:disabled) { transform: scale(.97); } .dugme:disabled { opacity: .55; }
+  .dugme-ana { background: var(--vurgu); color: var(--vurgu-yazi); }
+  .dugme-cerceve { background: var(--yuzey); border: 1px solid var(--cizgi); }
+  .dugme-sade { background: transparent; } .dugme-tehlike { background: var(--tehlike); color: #fff; }
+  .dugme-kucuk { min-height: 2.25rem; padding: 0 .8rem; font-size: .9rem; } .dugme-kare { width: 2.75rem; padding: 0; } .dugme-kare.dugme-kucuk { width: 2.25rem; }
+  @media (hover: hover) { .dugme-ek:hover:not(:disabled) { background: color-mix(in oklab, var(--ek), var(--yazi) 12%); } .dugme-ana:hover:not(:disabled) { background: color-mix(in oklab, var(--vurgu), var(--yazi) 14%); } .dugme-cerceve:hover:not(:disabled) { border-color: var(--yazi-2); } .dugme-sade:hover:not(:disabled) { background: color-mix(in oklab, var(--yazi) 7%, transparent); } }
+  .girdi { width: 100%; min-height: 2.75rem; padding: .6rem .85rem; border-radius: var(--kose); background: var(--yuzey); border: 1px solid var(--cizgi); outline: none; transition: border-color 140ms, box-shadow 140ms; }
+  textarea.girdi { min-height: 7rem; resize: vertical; line-height: 1.55; }
+  .girdi:hover { border-color: var(--yazi-2); } .girdi:focus { border-color: var(--vurgu); box-shadow: 0 0 0 3px color-mix(in oklab, var(--vurgu) 22%, transparent); }
+  .girdi[aria-invalid=true] { border-color: var(--tehlike); }
+  .baslik-dev { font-size: clamp(2.6rem, 6.4vw, 5.25rem); line-height: .98; }
+  .baslik-buyuk { font-size: clamp(2rem, 4vw, 3.25rem); line-height: 1.04; }
+  .kap { width: min(100% - 2.5rem, 78rem); margin-inline: auto; }
+  .serit { background: var(--serit); color: var(--serit-yazi); } .serit .girdi { color: var(--yazi); } .serit ::selection { background: var(--ek); color: var(--ek-yazi); }
+  .dugme-ek { background: var(--ek); color: var(--ek-yazi); } .dugme-buyuk { min-height: 3.35rem; padding-inline: 1.6rem; font-size: 1.075rem; }
+  .serit .dugme-cerceve { background: transparent; border-color: color-mix(in oklab, var(--serit-yazi) 45%, transparent); }
+  .serit :focus-visible { outline-color: var(--ek); }
+  .foto { width: 100%; height: 100%; object-fit: cover; background: var(--yuzey-2); }
+  .foto-cerceve { overflow: hidden; border-radius: calc(var(--kose) * 1.6); }
+  .gelis { animation: gelis 620ms var(--ease-cik) backwards; }
+  .iskelet { background: linear-gradient(90deg, var(--yuzey-2) 30%, var(--cizgi) 50%, var(--yuzey-2) 70%); background-size: 220% 100%; border-radius: var(--kose); animation: iskelet 1.3s linear infinite; }
+  .menu { background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: calc(var(--kose) * 1.2); box-shadow: var(--golge-ust); padding: .3rem; transform-origin: top right; animation: belir 150ms var(--ease-cik); }
+  dialog.pencere { margin: auto; width: min(100% - 2rem, 34rem); max-height: min(88dvh, 52rem); overflow: auto; border: 0; border-radius: calc(var(--kose) * 1.8); background: var(--yuzey); color: var(--yazi); box-shadow: var(--golge-ust); }
+  dialog.pencere[open] { animation: belir 220ms var(--ease-cik); } dialog.pencere::backdrop { background: rgb(8 12 20 / .5); animation: sol 200ms ease-out; }
+  @media (max-width: 40rem) { dialog.pencere { margin: auto 0 0; width: 100%; max-width: 100%; border-radius: calc(var(--kose) * 2) calc(var(--kose) * 2) 0 0; } dialog.pencere[open] { animation: cekmece 380ms var(--ease-cekmece); } }
+}
+@keyframes iskelet { to { background-position: -220% 0; } }
+@keyframes gelis { from { opacity: 0; transform: translateY(22px); } }
+@keyframes belir { from { opacity: 0; transform: scale(.96) translateY(4px); } }
+@keyframes cekmece { from { transform: translateY(100%); } }
+@keyframes sol { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, ::before, ::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }

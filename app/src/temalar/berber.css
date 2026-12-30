@@ -1,0 +1,27 @@
+/* Berber dükkânı havası: koyu yeşil ve pirinç tonları */
+:root {
+  color-scheme: dark;
+  --zemin: #0d1613; 
+  --yuzey: #13221c; 
+  --yuzey-2: #1b3027; 
+  --cizgi: #29473b; 
+  --yazi: #f0f4f2; 
+  --yazi-2: #a2b8ad;
+  --vurgu: #d4af37; /* Pirinç tonu / altın */
+  --vurgu-yazi: #0d1613; 
+  --vurgu-acik: #3d3419; 
+  --tehlike: #ff8d80; 
+  --basari: #5fd3a2; 
+  --uyari: #f0bd62;
+  --serit: #08100d; 
+  --serit-yazi: #f0f4f2; 
+  --ek: #214235; 
+  --ek-yazi: #d4af37;
+  --govde: system-ui, sans-serif; 
+  --baslik: system-ui, sans-serif; 
+  --baslik-aralik: -.025em; 
+  --baslik-kalin: 800;
+  --kose: .35rem; 
+  --golge: 0 4px 12px rgb(0 0 0 / .4); 
+  --golge-ust: 0 22px 56px -16px rgb(0 0 0 / .7);
+}

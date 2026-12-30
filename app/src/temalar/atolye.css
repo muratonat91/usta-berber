@@ -1,0 +1,12 @@
+/* Saglam ve is bilir: usta, tamir, insaat, oto, uretim */
+@import "@fontsource-variable/archivo";
+@import "@fontsource-variable/instrument-sans";
+
+:root {
+  color-scheme: light;
+  --zemin: #f1f3f3; --yuzey: #ffffff; --yuzey-2: #e3e7e7; --cizgi: #cdd4d4; --yazi: #15191a; --yazi-2: #525c5e;
+  --vurgu: #b83a06; --vurgu-yazi: #ffffff; --vurgu-acik: #ffe4d6; --tehlike: #b3261e; --basari: #0b6b46; --uyari: #855300;
+  --serit: #1c2526; --serit-yazi: #eef3f3; --ek: #ffb020; --ek-yazi: #2a1a00;
+  --govde: "Instrument Sans Variable", system-ui, sans-serif; --baslik: "Archivo Variable", system-ui, sans-serif; --baslik-aralik: -.025em; --baslik-kalin: 800;
+  --kose: .25rem; --golge: 0 1px 2px rgb(10 16 28 / .06); --golge-ust: 0 22px 56px -16px rgb(10 16 28 / .32);
+}

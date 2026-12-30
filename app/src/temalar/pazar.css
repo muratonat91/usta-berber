@@ -1,0 +1,12 @@
+/* Canli ve istah acici: yemek, kafe, etkinlik, magaza */
+@import "@fontsource-variable/bricolage-grotesque";
+@import "@fontsource-variable/figtree";
+
+:root {
+  color-scheme: light;
+  --zemin: #ffffff; --yuzey: #ffffff; --yuzey-2: #f3f1f6; --cizgi: #dfdbe6; --yazi: #1f1528; --yazi-2: #5e5369;
+  --vurgu: #c81e3a; --vurgu-yazi: #ffffff; --vurgu-acik: #ffe0e3; --tehlike: #b3261e; --basari: #0b6b46; --uyari: #855300;
+  --serit: #ffd23f; --serit-yazi: #291c00; --ek: #0b5c63; --ek-yazi: #e9feff;
+  --govde: "Figtree Variable", system-ui, sans-serif; --baslik: "Bricolage Grotesque Variable", system-ui, sans-serif; --baslik-aralik: -.025em; --baslik-kalin: 800;
+  --kose: .85rem; --golge: 0 1px 2px rgb(10 16 28 / .06); --golge-ust: 0 22px 56px -16px rgb(10 16 28 / .32);
+}

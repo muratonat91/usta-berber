@@ -1,0 +1,12 @@
+/* Berber dükkânı havası: açık zemin, koyu yeşil ve pirinç tonları */
+@import "@fontsource/young-serif";
+@import "@fontsource-variable/hanken-grotesk";
+
+:root {
+  color-scheme: light;
+  --zemin: #faf7f2; --yuzey: #ffffff; --yuzey-2: #f2ece1; --cizgi: #dfd7c7; --yazi: #14241a; --yazi-2: #48574c;
+  --vurgu: #16462c; --vurgu-yazi: #ffffff; --vurgu-acik: #e3ede6; --tehlike: #ba2823; --basari: #156b3e; --uyari: #8a5704;
+  --serit: #102d1d; --serit-yazi: #f4f8f5; --ek: #c49a45; --ek-yazi: #201704;
+  --govde: "Hanken Grotesk Variable", system-ui, sans-serif; --baslik: "Young Serif", Georgia, serif; --baslik-aralik: -.02em; --baslik-kalin: 400;
+  --kose: .375rem; --golge: 0 1px 3px rgb(16 36 24 / .06), 0 4px 12px rgb(16 36 24 / .04); --golge-ust: 0 20px 48px -12px rgb(16 36 24 / .25);
+}
